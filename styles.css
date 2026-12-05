@@ -1,0 +1,301 @@
+/* =========================
+   Global Styles
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 4px;
+}
+
+/* =========================
+   Navigation Header
+========================= */
+
+.header-section {
+    color: #fff;
+    background: #1f2937;
+}
+
+.header {
+    width: 70%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.header ul {
+    display: flex;
+    gap: 25px;
+
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.header a {
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+/* =========================
+   Hero Area
+========================= */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    width: 100%;
+    padding: 65px 15% 70px;
+
+    color: #fff;
+    background: #1f2937;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    margin: 0 0 8px;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.hero-content p {
+    color: #e5e7eb;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.button {
+    display: inline-block;
+    padding: 9px 25px;
+
+    color: #fff;
+    background: #3882f6;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero-image {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 200px;
+
+    color: #fff;
+    background: #6b7280;
+    text-align: center;
+}
+
+/* =========================
+   Information Area
+========================= */
+
+.information {
+    padding: 25px 20px 60px;
+    text-align: center;
+}
+
+.information h2 {
+    margin-bottom: 35px;
+    font-size: 28px;
+}
+
+.information-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.information-item {
+    width: 150px;
+}
+
+.information-box {
+    width: 150px;
+    height: 150px;
+
+    border: 3px solid #3882f6;
+    border-radius: 12px;
+}
+
+.information-item p {
+    margin-top: 5px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+/* =========================
+   Quote Area
+========================= */
+
+.quote {
+    padding: 80px 20px;
+    background: #e5e7eb;
+}
+
+.quote-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.quote-text {
+    margin: 0;
+
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.4;
+}
+
+.quote-author {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* =========================
+   Sign-up Area
+========================= */
+
+.signup-section {
+    padding: 70px 20px;
+}
+
+.signup-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px 60px;
+
+    color: #fff;
+    background: #3882f6;
+    border-radius: 7px;
+}
+
+.signup-text h2 {
+    margin: 0 0 5px;
+    font-size: 18px;
+}
+
+.signup-text p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.signup-button {
+    padding: 8px 25px;
+
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 7px;
+
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    padding: 20px;
+
+    color: #fff;
+    background: #1f2937;
+
+    font-size: 14px;
+    text-align: center;
+}
+
+/* =========================
+   Mobile Layout
+========================= */
+
+@media screen and (max-width: 700px) {
+
+    .header {
+        width: 90%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 8%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 180px;
+    }
+
+    .information h2 {
+        font-size: 24px;
+    }
+
+    .information-container {
+        gap: 25px;
+    }
+
+    .quote {
+        padding: 50px 25px;
+    }
+
+    .quote-text {
+        font-size: 22px;
+    }
+
+    .signup-container {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+}
